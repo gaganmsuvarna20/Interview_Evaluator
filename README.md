@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Technical Interview Evaluator - Autonomous Hiring Panel
 
 A multi-agent AI system that evaluates job candidates autonomously by analyzing resumes, interview transcripts, and job descriptions. The system identifies discrepancies, contradictions, and reaches a hiring consensus through a simulated panel discussion.
@@ -257,3 +258,7 @@ For issues or questions about the implementation, review the code comments or cr
 ---
 
 **Built with Laravel 10 + OpenAI + Multi-Agent Architecture**
+=======
+# Interview_Evaluator
+hackthon vexstrom26
+>>>>>>> ba63fe6d53fea9e3358f3333a4e8c32303b57750
